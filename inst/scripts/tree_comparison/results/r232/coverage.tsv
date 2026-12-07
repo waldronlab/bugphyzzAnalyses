@@ -1,0 +1,8 @@
+what	n	ltp	gtdb
+NCBI species on the tree		19332	92147
+tree tips with an NCBI species		19332	48236
+curated species	83076	18977	66974
+curated genera	2417	2205	2266
+BugSigDB species	5819	2733	4790
+BugSigDB genera	1985	1415	1607
+BugSigDB species on GTDB only, named sp./bacterium/CAG:/oral taxon	2124		1674
