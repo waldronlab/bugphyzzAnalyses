@@ -1,0 +1,41 @@
+attribute	metric	bin	n_gtdb	n_ltp	score_gtdb	score_ltp	accuracy_or_mae_gtdb	accuracy_or_mae_ltp
+aerophilicity	kappa	<0.02	4925	3169	0.596	0.548	0.869	0.875
+aerophilicity	kappa	0.02-0.05	2890	4296	0.638	0.653	0.884	0.888
+aerophilicity	kappa	0.05-0.1	1665	2302	0.783	0.711	0.903	0.865
+aerophilicity	kappa	0.1-0.2	747	753	0.729	0.745	0.85	0.855
+aerophilicity	kappa	>0.2	383	90	0.705	0.597	0.83	0.778
+biosafety level	kappa	<0.02	4747	3408	0.572	0.578	0.916	0.916
+biosafety level	kappa	0.02-0.05	2465	3695	0.588	0.551	0.946	0.94
+biosafety level	kappa	0.05-0.1	1550	2047	0.614	0.561	0.944	0.927
+biosafety level	kappa	0.1-0.2	810	704	0.538	0.423	0.907	0.889
+biosafety level	kappa	>0.2	386	104	0.569	0.583	0.92	0.962
+gram stain	kappa	<0.02	5749	3847	0.973	0.975	0.987	0.988
+gram stain	kappa	0.02-0.05	3013	4651	0.955	0.968	0.978	0.985
+gram stain	kappa	0.05-0.1	1676	2326	0.949	0.928	0.975	0.966
+gram stain	kappa	0.1-0.2	825	721	0.915	0.898	0.961	0.956
+gram stain	kappa	>0.2	370	88	0.815	0.805	0.927	0.943
+growth temperature	r2	<0.02	6609	4454	0.608	0.578	2.747	2.564
+growth temperature	r2	0.02-0.05	3301	5066	0.581	0.621	3.222	3.071
+growth temperature	r2	0.05-0.1	1761	2485	0.604	0.635	3.645	3.575
+growth temperature	r2	0.1-0.2	822	764	0.519	0.488	4.021	4.158
+growth temperature	r2	>0.2	379	103	0.274	0.243	6.474	9.401
+motility	kappa	<0.02	4123	2624	0.705	0.718	0.853	0.859
+motility	kappa	0.02-0.05	2585	3730	0.62	0.621	0.817	0.813
+motility	kappa	0.05-0.1	1517	2142	0.606	0.618	0.809	0.815
+motility	kappa	0.1-0.2	689	686	0.513	0.537	0.758	0.771
+motility	kappa	>0.2	358	90	0.371	0.463	0.682	0.733
+optimal ph	r2	<0.02	773	456	0.306	0.204	0.522	0.583
+optimal ph	r2	0.02-0.05	883	1000	0.377	0.421	0.488	0.461
+optimal ph	r2	0.05-0.1	742	1075	0.306	0.367	0.537	0.503
+optimal ph	r2	0.1-0.2	444	473	0.287	0.152	0.535	0.558
+optimal ph	r2	>0.2	274	112	0.129	0.011	0.637	0.687
+shape	kappa	<0.02	4286	2684	0.621	0.642	0.906	0.892
+shape	kappa	0.02-0.05	2538	3782	0.547	0.547	0.885	0.897
+shape	kappa	0.05-0.1	1548	2194	0.535	0.524	0.862	0.868
+shape	kappa	0.1-0.2	769	743	0.512	0.58	0.817	0.851
+shape	kappa	>0.2	352	90	0.557	0.471	0.79	0.722
+spore formation	kappa	<0.02	2359	1448	0.937	0.925	0.973	0.967
+spore formation	kappa	0.02-0.05	1581	2204	0.925	0.931	0.968	0.97
+spore formation	kappa	0.05-0.1	1195	1708	0.811	0.872	0.936	0.958
+spore formation	kappa	0.1-0.2	660	660	0.785	0.68	0.938	0.915
+spore formation	kappa	>0.2	336	111	0.378	0.516	0.887	0.928

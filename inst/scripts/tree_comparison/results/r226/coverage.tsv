@@ -1,0 +1,12 @@
+what	n	ltp	gtdb
+NCBI species on the tree		19332	77108
+tree tips with an NCBI species		19332	43336
+bacterial tips in the cross-validation		18682	41448
+median branch length (LTP: whole tree; GTDB: bacterial tree)		0.0071	0.0275
+curated species	83076	18977	53606
+curated genera	2417	2205	2239
+BugSigDB species	5819	2733	4751
+BugSigDB genera	1985	1415	1602
+curated species, one per bacterial tip	83076	18343	29463
+BugSigDB species, one per bacterial tip	5819	2717	3705
+BugSigDB species on GTDB only, named sp./bacterium/CAG:/oral taxon	2103		1660

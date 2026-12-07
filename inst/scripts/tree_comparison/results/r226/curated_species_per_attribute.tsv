@@ -1,0 +1,36 @@
+attribute	curated_species	ltp	gtdb
+gc content	79420	18479	52273
+genome size	79224	17307	52867
+coding genes	77879	17221	52039
+growth temperature	18912	15548	15355
+gram stain	16614	13961	14020
+aerophilicity	14439	12705	12267
+shape	12565	11197	10864
+biosafety level	12174	11810	10546
+motility	11938	10925	10305
+spore formation	8077	7146	7001
+habitat	6672	5858	5801
+length	5959	5780	4920
+width	5832	5655	4805
+optimal ph	4056	3839	3499
+animal pathogen	2801	2153	2698
+extreme environment	2767	1943	2691
+plant pathogenicity	2249	1547	2183
+host-associated	1801	1300	1747
+COGEM pathogenicity rating	1445	1070	1410
+antimicrobial sensitivity	1080	819	1067
+arrangement	869	704	848
+biofilm formation	603	458	592
+temperature class	570	553	484
+spore shape	552	358	539
+hemolysis	511	494	481
+halophily class	486	476	418
+disease association	237	212	236
+ph class	210	203	181
+mutation rate per site per year	33	32	33
+Health associated	28	20	28
+mutation rate per site per generation	26	25	26
+Butyrate-Producing Bacteria	25	8	9
+lactate producing	14	4	5
+hydrogen gas producing	13	4	5
+antimicrobial resistance	7	6	6

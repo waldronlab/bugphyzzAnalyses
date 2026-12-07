@@ -1,0 +1,9 @@
+attribute	metric	n_heldout	ltp	gtdb	fold_diff_min	fold_diff_max	distance_matched_gtdb	distance_matched_ltp	n_targets_gtdb	n_targets_ltp	ratio_gtdb	ratio_ltp
+aerophilicity	kappa	10610	0.676	0.678	-0.009	0.022	0.705	0.671	34795	6401	1.572	0.94
+biosafety level	kappa	9958	0.555	0.579	0.004	0.05	0.554	0.55	36060	7238	1.906	1.285
+gram stain	kappa	11633	0.958	0.957	-0.005	0.002	0.933	0.957	33492	5140	1.677	1.03
+growth temperature	r2	12872	0.61	0.584	-0.035	-0.016	0.506	0.609	31859	3687	1.729	1.007
+motility	kappa	9272	0.641	0.64	-0.011	0.012	0.58	0.639	36435	8094	1.632	1.033
+optimal ph	r2	3116	0.301	0.302	-0.017	0.021	0.241	0.295	43000	15118	1.508	1.069
+shape	kappa	9493	0.575	0.574	-0.018	0.011	0.573	0.574	36048	7853	1.684	1.02
+spore formation	kappa	6131	0.896	0.887	-0.017	0.009	0.837	0.895	39704	11639	1.623	1.035
