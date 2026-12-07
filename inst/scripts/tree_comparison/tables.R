@@ -7,6 +7,7 @@ ge_of <- setNames(tx$genus, tx$taxid); nm_of <- setNames(tx$name, tx$taxid)
 maps <- readRDS("out/maps.rds")
 ls <- maps$ltpmap$sp; gs <- maps$best$sp
 lg <- unique(ge_of[ls]); gg <- unique(ge_of[gs])
+ls_cv <- maps$ltpmap[kingdom_taxid == "2", sp]; gs_cv <- maps$tipmap[dom == "bac", sp]
 
 ## Coverage: NCBI taxa that each tree can place
 cur <- readRDS("out/bp.rds")[Evidence != "asr"]
@@ -33,6 +34,9 @@ coverage <- rbind(
     row("curated genera", cg, lg, gg),
     row("BugSigDB species", bsp, ls, gs),
     row("BugSigDB genera", bge, lg, gg),
+    ## the same counts on the cross-validation's tips only: bacteria, one NCBI species per tip
+    row("curated species, one per bacterial tip", cs, ls_cv, gs_cv),
+    row("BugSigDB species, one per bacterial tip", bsp, ls_cv, gs_cv),
     data.table(what = "BugSigDB species on GTDB only, named sp./bacterium/CAG:/oral taxon",
                n = length(setdiff(bsp[bsp %in% gs], ls)), ltp = NA,
                gtdb = sum(grepl(odd, nm_of[setdiff(bsp[bsp %in% gs], ls)])))

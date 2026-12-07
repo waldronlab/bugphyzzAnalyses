@@ -7,4 +7,6 @@ curated species	83076	18977	66974
 curated genera	2417	2205	2266
 BugSigDB species	5819	2733	4790
 BugSigDB genera	1985	1415	1607
+curated species, one per bacterial tip	83076	18343	33059
+BugSigDB species, one per bacterial tip	5819	2717	3725
 BugSigDB species on GTDB only, named sp./bacterium/CAG:/oral taxon	2124		1674

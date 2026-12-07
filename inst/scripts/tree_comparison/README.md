@@ -50,6 +50,10 @@ R232 was run too, as a check (`results/r232/`). Both were run on 26 and 27 Novem
 | Curated genera (of 2,417) | 2,205 | 2,239 |
 | BugSigDB species (of 5,819) | 2,733 | 4,751 |
 | BugSigDB genera (of 1,985) | 1,415 | 1,602 |
+| Curated species, one per bacterial tip | 18,343 | 29,463 |
+| BugSigDB species, one per bacterial tip | 2,717 | 3,705 |
+
+The last two rows count only the tips the cross-validation uses (bacteria, one NCBI species per tip). GTDB's lead is smaller on that definition but still there.
 
 - Of the 2,103 BugSigDB species that only GTDB places, 1,660 have names like "sp.", "bacterium", "CAG:" or "oral taxon".
 - GTDB's lead in curated species is in genome-derived attributes (G+C content, genome size, coding genes). For phenotypes, both trees hold about as many curated species (`results/r226/curated_species_per_attribute.tsv`).
