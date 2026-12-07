@@ -17,9 +17,18 @@ bs <- readRDS("out/bsdb_ids.rds")
 bsp <- unique(bs[rk_of[bs] %in% "species"]); bge <- unique(bs[rk_of[bs] %in% "genus"])
 odd <- " sp[.]| bacterium|CAG:|oral taxon"
 row <- function(what, x, l, g) data.table(what, n = length(x), ltp = sum(x %in% l), gtdb = sum(x %in% g))
+## "On the tree" means assigned to a tip, bacteria and archaea: an NCBI species gets the state of
+## the tip (GTDB cluster) holding most of its genomes, and several species can share a tip. The
+## cross-validation uses fewer: bacterial tips only, one species per tip (cross_validation.tsv).
+suppressMessages(library(ape))
+lt <- readRDS("out/ltp.rds")$tree; gt <- read.tree(gzfile("dl/bac120.tree.gz"))
 coverage <- rbind(
     data.table(what = "NCBI species on the tree", n = NA, ltp = length(ls), gtdb = length(gs)),
     data.table(what = "tree tips with an NCBI species", n = NA, ltp = nrow(maps$ltpmap), gtdb = nrow(maps$tipmap)),
+    data.table(what = "bacterial tips in the cross-validation", n = NA,
+               ltp = nrow(maps$ltpmap[kingdom_taxid == "2"]), gtdb = nrow(maps$tipmap[dom == "bac"])),
+    data.table(what = "median branch length (LTP: whole tree; GTDB: bacterial tree)", n = NA,
+               ltp = round(median(lt$edge.length), 4), gtdb = round(median(gt$edge.length), 4)),
     row("curated species", cs, ls, gs),
     row("curated genera", cg, lg, gg),
     row("BugSigDB species", bsp, ls, gs),

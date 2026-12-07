@@ -1,6 +1,8 @@
 what	n	ltp	gtdb
 NCBI species on the tree		19332	92147
 tree tips with an NCBI species		19332	48236
+bacterial tips in the cross-validation		18682	46202
+median branch length (LTP: whole tree; GTDB: bacterial tree)		0.0071	0.0086
 curated species	83076	18977	66974
 curated genera	2417	2205	2266
 BugSigDB species	5819	2733	4790

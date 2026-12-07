@@ -38,11 +38,14 @@ R232 was run too, as a check (`results/r232/`). Both were run on 26 and 27 Novem
 
 ## Results (R226)
 
-`results/r226/coverage.tsv`:
+`results/r226/coverage.tsv`. "On the tree" means assigned to a tip, bacteria and archaea; several NCBI species can share a GTDB tip and get its state. The cross-validation uses bacterial tips only, one species per tip.
+
 
 | | LTP | GTDB R226 |
 |---|---|---|
 | NCBI species on the tree | 19,332 | 77,108 (on 43,336 tips) |
+| Bacterial tips in the cross-validation | 18,682 | 41,448 |
+| Median branch length | 0.0071 | 0.0275 |
 | Curated species (of 83,076) | 18,977 | 53,606 |
 | Curated genera (of 2,417) | 2,205 | 2,239 |
 | BugSigDB species (of 5,819) | 2,733 | 4,751 |
@@ -71,7 +74,7 @@ R232 was run too, as a check (`results/r232/`). Both were run on 26 and 27 Novem
 - ADR 0006's gate applies to them as to any imputation.
 
 **Branch lengths differ between releases.**
-- R226 branches are about three times as long as R232's: median edge 0.028 against 0.0086, after R232 removed compositional bias from its alignment. R232's are on the scale of LTP's.
+- R226 branches are much longer than LTP's and R232's: median 0.028, against 0.007 on LTP and 0.009 on R232 (R232 removed compositional bias from its alignment).
 - On R226, held-out species have a median distance of 0.08 to the nearest curated tip, against 0.02 on R232 and 0.03 on LTP.
 - So for R226, the ADR 0006 bins and the `nsti2Freq()` cut-offs, which are in LTP units, have to be recalibrated.
 - For the same reason, `cross_validation_by_distance.tsv` compares the trees at equal distance only for R232.

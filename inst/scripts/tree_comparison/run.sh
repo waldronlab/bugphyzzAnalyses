@@ -14,9 +14,9 @@ mkdir -p "$work/dl" "$work/out"
 cd "$work"
 
 gtdb=https://data.gtdb.ecogenomic.org/releases/release$rel/$rel.0
-curl -sSL -o dl/MD5SUM.txt "$gtdb/MD5SUM.txt"
+curl -fsSL -o dl/MD5SUM.txt "$gtdb/MD5SUM.txt"
 for f in bac120_r$rel.tree.gz ar53_r$rel.tree.gz bac120_metadata_r$rel.tsv.gz ar53_metadata_r$rel.tsv.gz; do
-    [ -f "dl/$f" ] || curl -sSL -o "dl/$f" "$gtdb/$f"
+    [ -f "dl/$f" ] || curl -fsSL -o "dl/$f" "$gtdb/$f"
     expected=$(grep " \./$f\$" dl/MD5SUM.txt | cut -d' ' -f1)
     [ "$(openssl md5 -r "dl/$f" | cut -d' ' -f1)" = "$expected" ] || { echo "md5 mismatch: $f" >&2; exit 1; }
 done
@@ -24,11 +24,11 @@ done
 ## bugphyzz export of 2026-11-22 and BugSigDB of 2026-11-26, pinned by commit
 bp=https://media.githubusercontent.com/media/waldronlab/bugphyzzExports/349852f
 for k in binary multistate numeric; do
-    [ -f "dl/bugphyzz_$k.csv" ] || curl -sSL -o "dl/bugphyzz_$k.csv" "$bp/bugphyzz_$k.csv"
+    [ -f "dl/bugphyzz_$k.csv" ] || curl -fsSL -o "dl/bugphyzz_$k.csv" "$bp/bugphyzz_$k.csv"
 done
 bs=https://raw.githubusercontent.com/waldronlab/BugSigDBExports/9058070
 for f in genus_ncbi_exact species_ncbi_exact mixed_ncbi; do
-    [ -f "dl/bsdb_$f.gmt" ] || curl -sSL -o "dl/bsdb_$f.gmt" "$bs/bugsigdb_signatures_$f.gmt"
+    [ -f "dl/bsdb_$f.gmt" ] || curl -fsSL -o "dl/bsdb_$f.gmt" "$bs/bugsigdb_signatures_$f.gmt"
 done
 
 ## columns by name: their positions differ between releases
